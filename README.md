@@ -126,7 +126,8 @@ python hgnn_node_classification.py
 
 ## Benchmark Platform
 
-The benchmark evaluation system compares synthetic hypergraphs against real-world hypergraphs through two complementary lenses:
+The benchmark evaluation system compares synthetic hypergraphs against real-world hypergraphs through two complementary lenses.  
+For more details and code, see the [HyMAGE Benchmark repository](https://github.com/anon-researcher-hub/HyMAGE-Benchmark).
 
 ![Benchmark Structure](Fig/Benchmarks.png)
 
@@ -152,3 +153,4 @@ The framework supports OpenAI-compatible APIs. Use `--base_url` to specify alter
 ## License
 
 This project is released under the MIT License.
+
